@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Color Palette Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+
+
+    <div class="container">
+        <h1>AI Color Palette Generator</h1>
+        <p>Upload an image to get a beautiful color palette instantly!</p>
+
+        <div class="upload-area">
+            <input type="file" id="image-upload" accept="image/*">
+            <label for="image-upload" class="upload-label">
+                Choose an Image
+            </label>
+        </div>
+
+        <div class="image-preview" id="image-preview-container">
+            <img id="uploaded-image" src="#" alt="Image Preview">
+        </div>
+
+        <div class="palette-container">
+            <div class="color-palette" id="color-palette"></div>
+        </div>
+    </div>
+
+
+
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/color-thief/2.6.0/color-thief.min.js" integrity="sha512-Qsp00gBIzIqLPECogMy5bQ6uOsMig9lc37A8qEHMvSze65UK21DHONbfSTY09zE9V8C0tQN+ldPU6w0wlBSfcA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="script.js"></script>
+</body>
+</html>
